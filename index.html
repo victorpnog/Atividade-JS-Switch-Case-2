@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pagamento com Desconto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Calculadora de Pagamento</h2>
+
+        <label for="valorCompra">Valor da compra:</label><br>
+        <input type="number" id="valorCompra" placeholder="Ex: 100"><br><br>
+
+        <label for="formaPagamento">Forma de pagamento:</label><br>
+        <select id="formaPagamento">
+            <option value="dinheiro">Dinheiro/PIX (10% de desconto)</option>
+            <option value="debito">Débito (5% de desconto)</option>
+            <option value="credito">Crédito (sem desconto)</option>
+        </select><br><br>
+
+        <button onclick="calcularPagamento()">Calcular</button>
+
+        <p id="resultado"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
